@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AnimaltVizfelszin/AnimaltVizfelszin.vcxproj" Id="802c1a38-e80d-4bc1-be58-d622bf8ffb91" />
+</Solution>
